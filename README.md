@@ -23,12 +23,13 @@ The animation illustrates the **conceptual** path from application setup through
 | Workflow | Play, pause, step through, and restart a conceptual workflow |
 | Epics and user stories | Eight epics and 36 proposed stories across two sprints |
 | Story details | User story, proposed requirements, acceptance criterion, edge case, dependencies, and suggested tasks |
+| Evaluations | AI-suggested 10-mark evaluations, editable criteria, an overview dashboard, and story comparisons |
 | Sprint planning | Story allocation for the two proposed sprints |
 | Use case | An illustrative usage-pricing example in Indian rupees |
 | Architecture | Interactive conceptual component diagrams |
 | Tasks, requirements, docs, and team guide | Suggested work breakdown, searchable requirements, glossary, and onboarding notes |
 
-Use the sidebar to navigate. The portal also includes global search, story-board filtering and sorting, light/dark mode, and print-friendly story details. These interactions use sample data in the browser; task checkboxes and other UI state are not saved.
+Use the sidebar to navigate. The portal also includes global search, story-board filtering and sorting, light/dark mode, and print-friendly story details. Evaluation records are saved in the current browser's local storage and are not shared with teammates; initial scores are AI suggestions pending team review, not official marks. Other UI state, including task checkboxes, is not saved.
 
 ## Conceptual architecture
 
